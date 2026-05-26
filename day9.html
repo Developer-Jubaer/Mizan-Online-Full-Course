@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দিন ৯ - নফী তাকিদ ব-লান</title>
+    
+    <!-- Google Fonts: Hind Siliguri for Bengali, Amiri for Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #10b981;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Prominent Back Button */
+        .nav-bar {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            background: var(--primary);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        .back-btn:hover {
+            background: var(--secondary);
+            transform: translateX(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.2rem;
+        }
+
+        /* Information Card */
+        .info-card {
+            background: var(--card-bg);
+            border-left: 5px solid var(--secondary);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .info-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+            font-size: 1.4rem;
+            border-bottom: 2px dashed var(--border-color);
+            padding-bottom: 10px;
+        }
+        
+        .note-alert {
+            background: #fef2f2;
+            border-left: 4px solid #ef4444;
+            padding: 15px;
+            border-radius: 4px;
+            margin-top: 15px;
+            color: #991b1b;
+            font-weight: 600;
+        }
+
+        /* Bahas Title */
+        .bahas-title {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: 700;
+            margin: 40px 0 20px 0;
+            text-align: center;
+            font-size: 1.3rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Responsive Table Wrapper */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin-bottom: 20px;
+            background: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Table Design */
+        .gordan-table {
+            width: 100%;
+            min-width: 700px;
+            border-collapse: collapse;
+        }
+
+        .gordan-table th, .gordan-table td {
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .gordan-table th {
+            background-color: #f1f5f9;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+
+        .gordan-table tr:hover {
+            background-color: #f8fafc;
+        }
+
+        /* Arabic Text */
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            direction: rtl;
+            color: #1e293b;
+            font-weight: bold;
+        }
+        
+        .arabic-sigah {
+            font-family: 'Amiri', serif;
+            font-size: 1.4rem;
+            direction: rtl;
+            color: #475569;
+            white-space: nowrap;
+        }
+
+        /* Audio Button */
+        .audio-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        .audio-btn:hover {
+            transform: scale(1.1);
+            background: #059669;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Golden Box & Copyright */
+        .golden-box {
+            background: linear-gradient(135deg, #fef08a, #f59e0b);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 40px 0 20px 0;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2);
+            border: 2px solid #d97706;
+            color: #451a03;
+        }
+        .golden-box h2 {
+            margin-top: 0;
+            color: #78350f;
+            font-size: 1.8rem;
+        }
+        .golden-box p {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+        .copyright {
+            text-align: center;
+            color: #64748b;
+            font-size: 1rem;
+            font-weight: 600;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- Prominent Back Button -->
+    <div class="nav-bar">
+        <a href="index.html" class="back-btn">⬅ ড্যাশবোর্ডে ফিরে যান</a>
+    </div>
+
+    <header>
+        <h1>দিন ৯ - নফী তাকিদ ব-লান</h1>
+        <p>ভবিষ্যৎ কালে দৃঢ় নেতিবাচক অর্থ (Emphasized Future Negative) - সম্পূর্ণ গর্দান</p>
+    </header>
+
+    <div class="info-card">
+        <h3>সংজ্ঞা ও গঠনের নিয়ম</h3>
+        <p><strong>সংজ্ঞা:</strong> ফেলে মুজারের শুরুতে <strong>لَنْ</strong> (লান) যুক্ত হয়ে যখন ভবিষ্যৎ কালে কোনো কাজ 'কখনোই হবে না' বা 'কখনোই করবে না' এরূপ দৃঢ় নেতিবাচক অর্থ প্রকাশ করে, তখন তাকে 'নফী তাকিদ ব-লান' (نفي تأكيد بلن) বলে।</p>
+        <p><strong>শব্দগত পরিবর্তন (আমল):</strong> মুজারের শুরুতে 'لَنْ' আসলে শব্দের শেষে কিছু পরিবর্তন ঘটে:
+            <ul>
+                <li>যে ৫টি সীগাহর শেষে পেশ (দাম্মা) থাকে (যেমন- يفعَلُ), সেগুলোর শেষে যবর (ফাতহা) হয়ে যায় (لَنْ يَفْعَلَ)।</li>
+                <li>যে ৭টি সীগাহর শেষে 'নুন এ'রাবী' (ن) থাকে (যেমন- يَفْعَلَانِ, يَفْعَلُونَ), তাদের নুন পড়ে যায় (لَنْ يَفْعَلَا, لَنْ يَفْعَلُوا)।</li>
+                <li>বাকি ২টি সীগাহ (জমা মুয়ান্নাছ গায়েব ও জমা মুয়ান্নাছ হাযির)-এর শেষের নুন (ن) অপরিবর্তিত থাকে, কারণ তা মাবনী বা অপরিবর্তনশীল (لَنْ يَفْعَلْنَ, لَنْ تَفْعَلْنَ)।</li>
+            </ul>
+        </p>
+        
+        <div class="note-alert">
+            <strong>লক্ষ্য করুন:</strong> যেহেতু 'لَنْ' শব্দটি নিজেই না-বোধক (মানফী) অর্থ দেয়, তাই এই নিয়মে কোনো ইছবাত (হাঁ-বোধক) বাহাস হয় না। এর কেবল মারুফ ও মাজহুল—এই দুটি বাহাস রয়েছে।
+        </div>
+    </div>
+
+    <!-- ================== বাহাস ১ ================== -->
+    <div class="bahas-title">بحث نفي تأكيد بلن در فعل مستقبل معروف<br>(দৃঢ় নেতিবাচক ভবিষ্যৎ কাল - কর্তৃবাচ্য)</div>
+    
+    <div class="table-responsive">
+        <table class="gordan-table">
+            <thead>
+                <tr>
+                    <th>সীগাহ (صیغة)</th>
+                    <th>আরবি শব্দ</th>
+                    <th>উচ্চারণ শুনুন</th>
+                    <th>অর্থ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">لَنْ يَفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ يَفْعَلَ')">🔊</button></td><td>সে (১ জন পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">لَنْ يَفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ يَفْعَلَا')">🔊</button></td><td>তারা (২ জন পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">لَنْ يَفْعَلُوا</td><td><button class="audio-btn" onclick="playAudio('لَنْ يَفْعَلُوا')">🔊</button></td><td>তারা (সকল পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">لَنْ تَفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلَ')">🔊</button></td><td>সে (১ জন মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">لَنْ تَفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلَا')">🔊</button></td><td>তারা (২ জন মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">لَنْ يَفْعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ يَفْعَلْنَ')">🔊</button></td><td>তারা (সকল মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">لَنْ تَفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلَ')">🔊</button></td><td>তুমি (১ জন পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">لَنْ تَفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلَا')">🔊</button></td><td>তোমরা (২ জন পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">لَنْ تَفْعَلُوا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلُوا')">🔊</button></td><td>তোমরা (সকল পুরুষ) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">لَنْ تَفْعَلِي</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلِي')">🔊</button></td><td>তুমি (১ জন মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">لَنْ تَفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلَا')">🔊</button></td><td>তোমরা (২ জন মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">لَنْ تَفْعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تَفْعَلْنَ')">🔊</button></td><td>তোমরা (সকল মহিলা) কখনোই করবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">لَنْ أَفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ أَفْعَلَ')">🔊</button></td><td>আমি (১ জন পুরুষ/মহিলা) কখনোই করব না</td></tr>
+                <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">لَنْ نَفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ نَفْعَلَ')">🔊</button></td><td>আমরা (সকল পুরুষ/মহিলা) কখনোই করব না</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ================== বাহাস ২ ================== -->
+    <div class="bahas-title">بحث نفي تأكيد بلن در فعل مستقبل مجهول<br>(দৃঢ় নেতিবাচক ভবিষ্যৎ কাল - কর্মবাচ্য)</div>
+    
+    <div class="table-responsive">
+        <table class="gordan-table">
+            <thead>
+                <tr>
+                    <th>সীগাহ (صیغة)</th>
+                    <th>আরবি শব্দ</th>
+                    <th>উচ্চারণ শুনুন</th>
+                    <th>অর্থ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">لَنْ يُفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ يُفْعَلَ')">🔊</button></td><td>তাকে (১ জন পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">لَنْ يُفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ يُفْعَلَا')">🔊</button></td><td>তাদের (২ জন পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">لَنْ يُفْعَلُوا</td><td><button class="audio-btn" onclick="playAudio('لَنْ يُفْعَلُوا')">🔊</button></td><td>তাদের (সকল পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">لَنْ تُفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلَ')">🔊</button></td><td>তাকে (১ জন মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">لَنْ تُفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلَا')">🔊</button></td><td>তাদের (২ জন মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">لَنْ يُفْعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ يُفْعَلْنَ')">🔊</button></td><td>তাদের (সকল মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">لَنْ تُفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلَ')">🔊</button></td><td>তোমাকে (১ জন পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">لَنْ تُفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلَا')">🔊</button></td><td>তোমাদের (২ জন পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">لَنْ تُفْعَلُوا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلُوا')">🔊</button></td><td>তোমাদের (সকল পুরুষকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">لَنْ تُفْعَلِي</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلِي')">🔊</button></td><td>তোমাকে (১ জন মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">لَنْ تُفْعَلَا</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلَا')">🔊</button></td><td>তোমাদের (২ জন মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">لَنْ تُفْعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ تُفْعَلْنَ')">🔊</button></td><td>তোমাদের (সকল মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">لَنْ أُفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ أُفْعَلَ')">🔊</button></td><td>আমাকে (১ জন পুরুষ/মহিলাকে) কখনোই করা হবে না</td></tr>
+                <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">لَنْ نُفْعَلَ</td><td><button class="audio-btn" onclick="playAudio('لَنْ نُفْعَلَ')">🔊</button></td><td>আমাদেরকে (সকল পুরুষ/মহিলাকে) কখনোই করা হবে না</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Golden Box for Day 9 -->
+    <div class="golden-box">
+        <h2>আলহামদুলিল্লাহ! দারুণ কাজ! 🎯</h2>
+        <p>নবম দিনের পড়াও তুমি আয়ত্ত করে ফেলেছো! 'লান' (لَنْ) যুক্ত হওয়ার কারণে শব্দের শেষে যে পরিবর্তনগুলো (যবর হওয়া এবং নুন পড়ে যাওয়া) ঘটে, সেটি বুঝতে পারা আরবি ব্যাকরণের অনেক বড় একটি অর্জন। এই নিয়মটি কুরআনে অসংখ্য জায়গায় ব্যবহৃত হয়েছে। তোমার এই শেখার আগ্রহ অবিচল থাকুক!</p>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © এটি Handwriting Therapy এর নিজস্ব সম্পদ।
+    </div>
+
+</div>
+
+<!-- ResponsiveVoice Library (অডিওর জন্য) -->
+<script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+
+<!-- Updated Audio Script -->
+<script>
+    function playAudio(text) {
+        if(window.responsiveVoice) {
+            responsiveVoice.speak(text, "Arabic Male", {rate: 0.8});
+        } else {
+            alert('আপনার ইন্টারনেট কানেকশন চেক করুন, অডিও লাইব্রেরি লোড হয়নি।');
+        }
+    }
+</script>
+
+</body>
+</html>

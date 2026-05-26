@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দিন ২ - ফেলে মাজি কারীব</title>
+    
+    <!-- Google Fonts: Hind Siliguri for Bengali, Amiri for Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #10b981;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Prominent Back Button */
+        .nav-bar {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            background: var(--primary);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        .back-btn:hover {
+            background: var(--secondary);
+            transform: translateX(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.2rem;
+        }
+
+        /* Information Card */
+        .info-card {
+            background: var(--card-bg);
+            border-left: 5px solid var(--secondary);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .info-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+            font-size: 1.4rem;
+            border-bottom: 2px dashed var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        /* Bahas Title */
+        .bahas-title {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: 700;
+            margin: 40px 0 20px 0;
+            text-align: center;
+            font-size: 1.3rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Table Design */
+        .gordan-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .gordan-table th, .gordan-table td {
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .gordan-table th {
+            background-color: #f1f5f9;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .gordan-table tr:hover {
+            background-color: #f8fafc;
+        }
+
+        /* Arabic Text */
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            direction: rtl;
+            color: #1e293b;
+            font-weight: bold;
+        }
+        
+        .arabic-sigah {
+            font-family: 'Amiri', serif;
+            font-size: 1.4rem;
+            direction: rtl;
+            color: #475569;
+        }
+
+        /* Audio Button */
+        .audio-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        .audio-btn:hover {
+            transform: scale(1.1);
+            background: #059669;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+            /* Golden Box & Copyright */
+        .golden-box {
+            background: linear-gradient(135deg, #fef08a, #f59e0b);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 40px 0 20px 0;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2);
+            border: 2px solid #d97706;
+            color: #451a03;
+        }
+        .golden-box h2 {
+            margin-top: 0;
+            color: #78350f;
+            font-size: 1.8rem;
+        }
+        .golden-box p {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+        .copyright {
+            text-align: center;
+            color: #64748b;
+            font-size: 1rem;
+            font-weight: 600;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- Prominent Back Button -->
+    <div class="nav-bar">
+        <a href="index.html" class="back-btn">⬅ ড্যাশবোর্ডে ফিরে যান</a>
+    </div>
+
+    <header>
+        <h1>দিন ২ - ফেলে মাজি কারীব</h1>
+        <p>আসন্ন অতীত কাল (Present Perfect Tense) - সম্পূর্ণ গর্দান</p>
+    </header>
+
+    <div class="info-card">
+        <h3>সংজ্ঞা ও গঠনের নিয়ম</h3>
+        <p><strong>সংজ্ঞা:</strong> যে ফেল বা ক্রিয়া দ্বারা কোনো কাজ এইমাত্র শেষ হয়েছে বা তার রেশ এখনও বাকি আছে বোঝায়, তাকে 'ফেলে মাজি কারীব' (فعل ماض قريب) বলে।</p>
+        <p><strong>গঠন প্রণালী (মারুফ):</strong> ফেলে মাজি মুতলাক মারুফ (যেমন: فَعَلَ)-এর পূর্বে <strong>قَدْ</strong> (ক্বাদ) শব্দটি যুক্ত করলে মাজি কারীব মারুফ গঠিত হয়। যেমন: <strong>قَدْ فَعَلَ</strong> (সে এইমাত্র করল/সে করেছে)।</p>
+        <p><strong>গঠন প্রণালী (মাজহুল):</strong> মাজি মুতলাক মাজহুল (যেমন: فُعِلَ)-এর পূর্বে <strong>قَدْ</strong> (ক্বাদ) যুক্ত করলে মাজি কারীব মাজহুল গঠিত হয়। যেমন: <strong>قَدْ فُعِلَ</strong> (তাকে এইমাত্র করা হলো)।</p>
+        <p><strong>নেতিবাচক (মানফী) গঠন:</strong> মাজি কারীবের শুরুতে <strong>مَا</strong> (মা) যুক্ত করে না-বোধক করতে হয়। যেমন: <strong>مَا قَدْ فَعَلَ</strong> (সে এইমাত্র করেনি)।</p>
+    </div>
+
+    <!-- ================== বাহাস ১ ================== -->
+    <div class="bahas-title">بحث إثبات فعل ماض قريب معروف<br>(হাঁ-বোধক আসন্ন অতীত কাল - কর্তৃবাচ্য)</div>
+    
+    <table class="gordan-table">
+        <thead>
+            <tr>
+                <th>সীগাহ (صیغة)</th>
+                <th>আরবি শব্দ</th>
+                <th>উচ্চারণ শুনুন</th>
+                <th>অর্থ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">قَدْ فَعَلَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلَ')">🔊</button></td><td>সে (১ জন পুরুষ) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">قَدْ فَعَلَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلَا')">🔊</button></td><td>তারা (২ জন পুরুষ) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">قَدْ فَعَلُوا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلُوا')">🔊</button></td><td>তারা (সকল পুরুষ) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">قَدْ فَعَلَتْ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلَتْ')">🔊</button></td><td>সে (১ জন মহিলা) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">قَدْ فَعَلَتَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلَتَا')">🔊</button></td><td>তারা (২ জন মহিলা) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">قَدْ فَعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْنَ')">🔊</button></td><td>তারা (সকল মহিলা) এইমাত্র করল</td></tr>
+            <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">قَدْ فَعَلْتَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتَ')">🔊</button></td><td>তুমি (১ জন পুরুষ) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">قَدْ فَعَلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتُمَا')">🔊</button></td><td>তোমরা (২ জন পুরুষ) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">قَدْ فَعَلْتُمْ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتُمْ')">🔊</button></td><td>তোমরা (সকল পুরুষ) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">قَدْ فَعَلْتِ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتِ')">🔊</button></td><td>তুমি (১ জন মহিলা) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">قَدْ فَعَلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتُمَا')">🔊</button></td><td>তোমরা (২ জন মহিলা) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">قَدْ فَعَلْتُنَّ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتُنَّ')">🔊</button></td><td>তোমরা (সকল মহিলা) এইমাত্র করলে</td></tr>
+            <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">قَدْ فَعَلْتُ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْتُ')">🔊</button></td><td>আমি (১ জন পুরুষ/মহিলা) এইমাত্র করলাম</td></tr>
+            <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">قَدْ فَعَلْنَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فَعَلْنَا')">🔊</button></td><td>আমরা (সকল পুরুষ/মহিলা) এইমাত্র করলাম</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ================== বাহাস ২ ================== -->
+    <div class="bahas-title">بحث إثبات فعل ماض قريب مجهول<br>(হাঁ-বোধক আসন্ন অতীত কাল - কর্মবাচ্য)</div>
+    
+    <table class="gordan-table">
+        <thead>
+            <tr>
+                <th>সীগাহ (صیغة)</th>
+                <th>আরবি শব্দ</th>
+                <th>উচ্চারণ শুনুন</th>
+                <th>অর্থ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">قَدْ فُعِلَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلَ')">🔊</button></td><td>তাকে (১ জন পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">قَدْ فُعِلَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلَا')">🔊</button></td><td>তাদের (২ জন পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">قَدْ فُعِلُوا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلُوا')">🔊</button></td><td>তাদের (সকল পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">قَدْ فُعِلَتْ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلَتْ')">🔊</button></td><td>তাকে (১ জন মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">قَدْ فُعِلَتَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلَتَا')">🔊</button></td><td>তাদের (২ জন মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">قَدْ فُعِلْنَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْنَ')">🔊</button></td><td>তাদের (সকল মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">قَدْ فُعِلْتَ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتَ')">🔊</button></td><td>তোমাকে (১ জন পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">قَدْ فُعِلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتُمَا')">🔊</button></td><td>তোমাদের (২ জন পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">قَدْ فُعِلْتُمْ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتُمْ')">🔊</button></td><td>তোমাদের (সকল পুরুষকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">قَدْ فُعِلْتِ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتِ')">🔊</button></td><td>তোমাকে (১ জন মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">قَدْ فُعِلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتُمَا')">🔊</button></td><td>তোমাদের (২ জন মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">قَدْ فُعِلْتُنَّ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتُنَّ')">🔊</button></td><td>তোমাদের (সকল মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">قَدْ فُعِلْتُ</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْتُ')">🔊</button></td><td>আমাকে (১ জন পুরুষ/মহিলাকে) এইমাত্র করা হলো</td></tr>
+            <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">قَدْ فُعِلْنَا</td><td><button class="audio-btn" onclick="playAudio('قَدْ فُعِلْنَا')">🔊</button></td><td>আমাদেরকে (সকল পুরুষ/মহিলাকে) এইমাত্র করা হলো</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ================== বাহাস ৩ ================== -->
+    <div class="bahas-title">بحث نفي فعل ماض قريب معروف<br>(না-বোধক আসন্ন অতীত কাল - কর্তৃবাচ্য)</div>
+    
+    <table class="gordan-table">
+        <thead>
+            <tr>
+                <th>সীগাহ (صیغة)</th>
+                <th>আরবি শব্দ</th>
+                <th>উচ্চারণ শুনুন</th>
+                <th>অর্থ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">مَا قَدْ فَعَلَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلَ')">🔊</button></td><td>সে (১ জন পুরুষ) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">مَا قَدْ فَعَلَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلَا')">🔊</button></td><td>তারা (২ জন পুরুষ) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">مَا قَدْ فَعَلُوا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلُوا')">🔊</button></td><td>তারা (সকল পুরুষ) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">مَا قَدْ فَعَلَتْ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلَتْ')">🔊</button></td><td>সে (১ জন মহিলা) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">مَا قَدْ فَعَلَتَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلَتَا')">🔊</button></td><td>তারা (২ জন মহিলা) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">مَا قَدْ فَعَلْنَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْنَ')">🔊</button></td><td>তারা (সকল মহিলা) এইমাত্র করল না</td></tr>
+            <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتَ')">🔊</button></td><td>তুমি (১ জন পুরুষ) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتُمَا')">🔊</button></td><td>তোমরা (২ জন পুরুষ) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتُمْ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتُمْ')">🔊</button></td><td>তোমরা (সকল পুরুষ) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتِ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتِ')">🔊</button></td><td>তুমি (১ জন মহিলা) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتُمَا')">🔊</button></td><td>তোমরা (২ জন মহিলা) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فَعَلْتُنَّ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتُنَّ')">🔊</button></td><td>তোমরা (সকল মহিলা) এইমাত্র করলে না</td></tr>
+            <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">مَا قَدْ فَعَلْتُ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْتُ')">🔊</button></td><td>আমি (১ জন পুরুষ/মহিলা) এইমাত্র করলাম না</td></tr>
+            <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">مَا قَدْ فَعَلْنَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فَعَلْنَا')">🔊</button></td><td>আমরা (সকল পুরুষ/মহিলা) এইমাত্র করলাম না</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ================== বাহাস ৪ ================== -->
+    <div class="bahas-title">بحث نفي فعل ماض قريب مجهول<br>(না-বোধক আসন্ন অতীত কাল - কর্মবাচ্য)</div>
+    
+    <table class="gordan-table">
+        <thead>
+            <tr>
+                <th>সীগাহ (صیغة)</th>
+                <th>আরবি শব্দ</th>
+                <th>উচ্চারণ শুনুন</th>
+                <th>অর্থ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td class="arabic-sigah">واحد مذكر غائب</td><td class="arabic-text">مَا قَدْ فُعِلَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلَ')">🔊</button></td><td>তাকে (১ জন পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر غائب</td><td class="arabic-text">مَا قَدْ فُعِلَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلَا')">🔊</button></td><td>তাদের (২ জন পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر غائب</td><td class="arabic-text">مَا قَدْ فُعِلُوا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلُوا')">🔊</button></td><td>তাদের (সকল পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث غائب</td><td class="arabic-text">مَا قَدْ فُعِلَتْ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلَتْ')">🔊</button></td><td>তাকে (১ জন মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث غائب</td><td class="arabic-text">مَا قَدْ فُعِلَتَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلَتَا')">🔊</button></td><td>তাদের (২ জন মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث غائب</td><td class="arabic-text">مَا قَدْ فُعِلْنَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْنَ')">🔊</button></td><td>তাদের (সকল মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">واحد مذكر حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتَ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتَ')">🔊</button></td><td>তোমাকে (১ জন পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مذكر حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتُمَا')">🔊</button></td><td>তোমাদের (২ জন পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">جمع مذكر حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتُمْ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتُمْ')">🔊</button></td><td>তোমাদের (সকল পুরুষকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">واحد مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتِ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتِ')">🔊</button></td><td>তোমাকে (১ জন মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">تثنية مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتُمَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتُمَا')">🔊</button></td><td>তোমাদের (২ জন মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">جمع مؤنث حاضر</td><td class="arabic-text">مَا قَدْ فُعِلْتُنَّ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتُنَّ')">🔊</button></td><td>তোমাদের (সকল মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">واحد متكلم</td><td class="arabic-text">مَا قَدْ فُعِلْتُ</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْتُ')">🔊</button></td><td>আমাকে (১ জন পুরুষ/মহিলাকে) এইমাত্র করা হলো না</td></tr>
+            <tr><td class="arabic-sigah">جمع متكلم</td><td class="arabic-text">مَا قَدْ فُعِلْنَا</td><td><button class="audio-btn" onclick="playAudio('مَا قَدْ فُعِلْنَا')">🔊</button></td><td>আমাদেরকে (সকল পুরুষ/মহিলাকে) এইমাত্র করা হলো না</td></tr>
+        </tbody>
+    </table>
+
+    <!-- Golden Box for Day 2 -->
+    <div class="golden-box">
+        <h2>আলহামদুলিল্লাহ! 🎉</h2>
+        <p>দ্বিতীয় দিনের চ্যালেঞ্জও তুমি দারুণভাবে পার করেছো। ধৈর্য আর ধারাবাহিকতাই হলো সাফল্যের মূল চাবিকাঠি। এভাবেই প্রতিদিন একটু একটু করে এগোতে থাকলে দেখবে বিশাল এই আরবি ব্যাকরণ একসময় একদম তোমার হাতের মুঠোয় চলে এসেছে। এগিয়ে যাও!</p>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © এটি Handwriting Therapy এর নিজস্ব সম্পদ।
+    </div>
+
+</div>
+
+<!-- ResponsiveVoice Library (অডিওর জন্য) -->
+<script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+
+<!-- Updated Audio Script -->
+<script>
+    function playAudio(text) {
+        if(window.responsiveVoice) {
+            responsiveVoice.speak(text, "Arabic Male", {rate: 0.8});
+        } else {
+            alert('আপনার ইন্টারনেট কানেকশন চেক করুন, অডিও লাইব্রেরি লোড হয়নি।');
+        }
+    }
+</script>
+
+</body>
+</html>

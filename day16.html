@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দিন ১৬ - সম্পূর্ণ মিজান রিভিশন ও মেধা যাচাই</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #1e3a8a; /* Royal Blue */
+            --secondary: #db2777; /* Magenta */
+            --accent: #10b981;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --border-color: #e2e8f0;
+        }
+
+        body { font-family: 'Hind Siliguri', sans-serif; background-color: var(--bg-color); color: var(--text-main); margin: 0; padding: 20px; line-height: 1.6; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        
+        .nav-bar { margin-bottom: 25px; text-align: left; }
+        .back-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--primary); color: white; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: all 0.3s ease; font-size: 1.1rem; }
+        .back-btn:hover { background: #1e40af; transform: translateX(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+
+        /* Grand Header */
+        header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; text-align: center; padding: 40px 20px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); position: relative; overflow: hidden; }
+        header h1 { margin: 0 0 10px 0; font-size: 2.5rem; display: flex; align-items: center; justify-content: center; gap: 15px; }
+        header p { font-size: 1.2rem; margin: 0; opacity: 0.9; }
+
+        /* Info Cards with Thematic Colors */
+        .info-card { background: var(--card-bg); border-left: 5px solid var(--secondary); padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .info-card h3 { display: flex; align-items: center; gap: 10px; margin-top: 0; font-size: 1.5rem; border-bottom: 2px dashed var(--border-color); padding-bottom: 10px; }
+        
+        /* Thematic Classes for Vibrancy */
+        .theme-welcome { border-left-color: #d946ef; background: linear-gradient(to right, #fdf4ff, #ffffff); }
+        .theme-welcome h3 { color: #a21caf; }
+        
+        .theme-teal-title { background: linear-gradient(135deg, #ccfbf1, #99f6e4); color: #0f766e; }
+        .theme-indigo-title { background: linear-gradient(135deg, #e0e7ff, #c7d2fe); color: #3730a3; }
+        .theme-green-title { background: linear-gradient(135deg, #d1fae5, #a7f3d0); color: #065f46; }
+
+        /* Bahas Title */
+        .bahas-title { padding: 15px 20px; border-radius: 8px; font-weight: 700; margin: 40px 0 20px 0; text-align: center; font-size: 1.4rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); display: flex; align-items: center; justify-content: center; gap: 12px; }
+        
+        /* Tables */
+        .table-responsive { width: 100%; overflow-x: auto; margin-bottom: 30px; background: var(--card-bg); border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .gordan-table { width: 100%; min-width: 700px; border-collapse: collapse; }
+        .gordan-table th, .gordan-table td { border: 1px solid var(--border-color); padding: 15px; text-align: center; vertical-align: middle; transition: background 0.3s ease; }
+        .gordan-table th { background-color: #f8fafc; font-weight: 700; color: var(--primary); font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        .gordan-table tr:hover td { background-color: #f1f5f9; }
+
+        /* Arabic Text */
+        .arabic-text { font-family: 'Amiri', serif; font-size: 2rem; direction: rtl; color: #1e293b; font-weight: bold; }
+        .arabic-sigah { font-family: 'Amiri', serif; font-size: 1.4rem; direction: rtl; color: #475569; white-space: nowrap; }
+
+        /* Audio Button */
+        .audio-btn { background: var(--accent); color: white; border: none; padding: 12px 18px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; transition: all 0.3s ease; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 4px 6px rgba(16, 185, 129, 0.3); }
+        .audio-btn:hover { transform: scale(1.1) translateY(-2px); background: #059669; box-shadow: 0 6px 12px rgba(16, 185, 129, 0.4); }
+
+
+/* ... আগের স্টাইলগুলো ... */
+
+/* নতুন যোগ করা স্টাইল */
+.question-card { 
+    background: #ffffff; 
+    border: 1px solid #e2e8f0; 
+    border-radius: 12px; 
+    padding: 25px; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 20px;
+}
+.skip-btn { 
+    background: #64748b; 
+    color: white; 
+    margin-left: 10px; 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 5px; 
+    cursor: pointer;
+}
+.option-btn { 
+    border: 2px solid #e2e8f0; 
+    padding: 15px; 
+    margin: 8px 0; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    background: #f8fafc; 
+    transition: all 0.2s; 
+}
+.option-btn:hover { border-color: #3b82f6; background: #eff6ff; }
+.selected { background: #3b82f6 !important; color: white; border-color: #2563eb; }
+
+/* প্রফেশনাল গোল্ডেন বক্স ডিজাইন */
+.golden-box {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    border: 2px solid #fbbf24;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+.golden-box h2 {
+    color: #92400e;
+    font-size: 1.8rem;
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.golden-box p {
+    color: #78350f;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.copyright {
+    text-align: center; /* এটি লাইনটিকে মাঝখানে নিয়ে আসবে */
+    margin-top: 20px;   /* বক্সের সাথে একটু দূরত্ব বজায় রাখার জন্য */
+    color: #64748b;     /* চাইলে রঙ হালকা করে দিতে পারেন */
+    font-size: 0.9rem;
+}
+
+</style>
+
+
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="nav-bar">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> ড্যাশবোর্ডে ফিরে যান</a>
+    </div>
+
+    <header>
+        <h1><i class="fas fa-crown"></i> দিন ১৬ - সম্পূর্ণ মিজান রিভিশন ও মেধা যাচাই</h1>
+        <p>গত ১৫ দিনের ইলমুস সরফের একনজরে সারসংক্ষেপ এবং গ্র্যান্ড সেলফ-অ্যাসেসমেন্ট</p>
+    </header>
+
+    <div class="info-card theme-welcome">
+        <h3><i class="fas fa-award"></i> অভিনন্দন!</h3>
+        <p>আলহামদুলিল্লাহ! আমরা সফলভাবে মিজানের মূল ভিত্তিগুলো শিখে ফেলেছি। আজকের ক্লাসটি হলো আমাদের ব্রেনকে রিফ্রেশ করার এবং গত ১৫ দিনের পুরো পড়াগুলোকে এক সুতোয় গাঁথার ক্লাস। নিচের ছকগুলোতে একনজরে চোখ বুলিয়ে নাও, তারপর প্রস্তুত হও গ্র্যান্ড মেধা যাচাইয়ের জন্য!</p>
+    </div>
+
+    <div class="bahas-title theme-teal-title">
+        <i class="fas fa-pen-nib"></i> خلاصة الأفعال (ফেল বা ক্রিয়ার মাস্টার ছক)
+    </div>
+    <div class="table-responsive">
+        <table class="gordan-table">
+            <thead>
+                <tr>
+                    <th>ফেলের নাম (نوع الفعل)</th>
+                    <th>সীগাহ (صیغة)</th>
+                    <th>আরবি শব্দ</th>
+                    <th>শুনুন</th>
+                    <th>অর্থ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ماضي معروف (অতীতকাল কর্তৃবাচ্য)</td>
+                    <td class="arabic-sigah">واحد مذكر غائب</td>
+                    <td class="arabic-text">فَعَلَ</td>
+                    <td><button class="audio-btn" onclick="playAudio('فَعَلَ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সে করল (অতীত)</td>
+                </tr>
+                <tr>
+                    <td>مضارع معروف (বর্তমান/ভবিষ্যৎ)</td>
+                    <td class="arabic-sigah">واحد مذكر غائب</td>
+                    <td class="arabic-text">يَفْعَلُ</td>
+                    <td><button class="audio-btn" onclick="playAudio('يَفْعَلُ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সে করছে/করবে</td>
+                </tr>
+                <tr>
+                    <td>نفي جحد بلم (না-বোধক অতীত)</td>
+                    <td class="arabic-sigah">واحد مذكر غائب</td>
+                    <td class="arabic-text">لَمْ يَفْعَلْ</td>
+                    <td><button class="audio-btn" onclick="playAudio('لَمْ يَفْعَلْ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সে করেনি</td>
+                </tr>
+                <tr>
+                    <td>أمر حاضر (আদেশসূচক - হাজের)</td>
+                    <td class="arabic-sigah">واحد مذكر حاضر</td>
+                    <td class="arabic-text">اِفْعَلْ</td>
+                    <td><button class="audio-btn" onclick="playAudio('اِفْعَلْ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>তুমি করো!</td>
+                </tr>
+                <tr>
+                    <td>نهي حاضر (নিষেধসূচক - হাজের)</td>
+                    <td class="arabic-sigah">واحد مذكر حاضر</td>
+                    <td class="arabic-text">لَا تَفْعَلْ</td>
+                    <td><button class="audio-btn" onclick="playAudio('لَا تَفْعَلْ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>তুমি করো না!</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="bahas-title theme-indigo-title">
+        <i class="fas fa-sitemap"></i> خلاصة الأسماء (ইসমে মুশতাকের মাস্টার ছক)
+    </div>
+    <div class="table-responsive">
+        <table class="gordan-table">
+            <thead>
+                <tr>
+                    <th>ইসমের নাম (نوع الاسم)</th>
+                    <th>ওজন / প্যাটার্ন (وزن)</th>
+                    <th>আরবি উদাহরণ</th>
+                    <th>শুনুন</th>
+                    <th>অর্থ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>اسم الفاعل (কর্তৃবাচক বিশেষ্য)</td>
+                    <td class="arabic-text">فَاعِلٌ</td>
+                    <td class="arabic-text">نَاصِرٌ</td>
+                    <td><button class="audio-btn" onclick="playAudio('نَاصِرٌ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সাহায্যকারী (কর্তা)</td>
+                </tr>
+                <tr>
+                    <td>اسم المفعول (কর্মবাচক বিশেষ্য)</td>
+                    <td class="arabic-text">مَفْعُولٌ</td>
+                    <td class="arabic-text">مَنْصُورٌ</td>
+                    <td><button class="audio-btn" onclick="playAudio('مَنْصُورٌ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>যাকে সাহায্য করা হয়েছে</td>
+                </tr>
+                <tr>
+                    <td>اسم الظرف (স্থান/কালবাচক)</td>
+                    <td class="arabic-text">مَفْعَلٌ / مَفْعِلٌ</td>
+                    <td class="arabic-text">مَسْجِدٌ</td>
+                    <td><button class="audio-btn" onclick="playAudio('مَسْجِدٌ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সিজদাহর স্থান (মসজিদ)</td>
+                </tr>
+                <tr>
+                    <td>اسم الآلة (যন্ত্রবাচক)</td>
+                    <td class="arabic-text">مِفْعَلٌ / مِفْعَالٌ</td>
+                    <td class="arabic-text">مِفْتَاحٌ</td>
+                    <td><button class="audio-btn" onclick="playAudio('مِفْتَاحٌ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>খোলার যন্ত্র (চাবি)</td>
+                </tr>
+                <tr>
+                    <td>اسم التفضيل (আধিক্যবাচক)</td>
+                    <td class="arabic-text">أَفْعَلُ</td>
+                    <td class="arabic-text">أَكْبَرُ</td>
+                    <td><button class="audio-btn" onclick="playAudio('أَكْبَرُ')"><i class="fas fa-volume-up"></i></button></td>
+                    <td>সবচেয়ে বড়</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="bahas-title theme-green-title">
+        <i class="fas fa-users"></i> الضمائر البارزة (১৪টি সর্বনাম বা যমীর)
+    </div>
+    <div class="table-responsive">
+        <table class="gordan-table">
+            <thead>
+                <tr>
+                    <th>পুরুষ (مذكر)</th>
+                    <th>অর্থ</th>
+                    <th>মহিলা (مؤنث)</th>
+                    <th>অর্থ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="arabic-text" style="color: #0369a1;">هُوَ <br><span style="font-size:1rem; color:#64748b;">هُمَا - هُمْ</span></td>
+                    <td>সে (গায়েব)<br><span style="font-size:0.9rem; color:#64748b;">তারা দু'জন - তারা সকলে</span></td>
+                    <td class="arabic-text" style="color: #be185d;">هِيَ <br><span style="font-size:1rem; color:#64748b;">هُمَا - هُنَّ</span></td>
+                    <td>সে (মহিলা গায়েব)<br><span style="font-size:0.9rem; color:#64748b;">তারা দু'জন - তারা সকলে</span></td>
+                </tr>
+                <tr>
+                    <td class="arabic-text" style="color: #0369a1;">أَنْتَ <br><span style="font-size:1rem; color:#64748b;">أَنْتُمَا - أَنْتُمْ</span></td>
+                    <td>তুমি (হাজের)<br><span style="font-size:0.9rem; color:#64748b;">তোমরা দু'জন - তোমরা সকলে</span></td>
+                    <td class="arabic-text" style="color: #be185d;">أَنْتِ <br><span style="font-size:1rem; color:#64748b;">أَنْتُمَا - أَنْتُنَّ</span></td>
+                    <td>তুমি (মহিলা হাজের)<br><span style="font-size:0.9rem; color:#64748b;">তোমরা দু'জন - তোমরা সকলে</span></td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="arabic-text" style="color: #15803d;">أَنَا (আমি)</td>
+                    <td colspan="2" class="arabic-text" style="color: #15803d;">نَحْنُ (আমরা)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+<div class="bahas-title" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff;">
+        <i class="fas fa-brain"></i> গ্র্যান্ড মেধা যাচাই: ১ম অংশ (প্রশ্ন ১ - ২৫)
+    </div>
+
+    <div class="info-card" style="border-left-color: #d97706;">
+        <p><em>নির্দেশনা:</em> সঠিক উত্তরটি মনে মনে নির্ধারণ করো এবং তোমার ইলমুস সরফের দখল যাচাই করো।</p>
+
+        <div id="mcq-container">
+            <div style="margin-bottom: 20px;">
+                <p><strong>১. 'فَعَلَ' এর সীগাহ কোনটি?</strong><br> ক. واحد مذكر حاضر খ. واحد مذكر غائب গ. جمع مذكر غائب ঘ. واحد مؤنث غائب</p>
+                <p><strong>২. 'يَنْصُرُونَ' কোন সীগাহ?</strong><br> ক. واحد مذكر غائب খ. جمع مذكر غائب গ. واحد مذكر حاضر ঘ. جمع مذكر حاضر</p>
+                <p><strong>৩. 'ضَرَبْتُ' কোন সীগাহ?</strong><br> ক. واحد متكلم খ. جمع متكلم গ. واحد مؤنث غائب ঘ. واحد مذكر حاضر</p>
+                <p><strong>৪. 'يَفْعَلْنَ' কোন সীগাহ?</strong><br> ক. جمع مذكر غائب খ. جمع مؤنث غائب গ. جمع مؤنث حاضر ঘ. تثنية مذكر غائب</p>
+                <p><strong>৫. 'تَنْصُرِينَ' কোন সীগাহ?</strong><br> ক. واحد مؤنث غائب খ. واحد مؤنث حاضر গ. تثنية مؤنث حاضر ঘ. جمع مؤنث غائب</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>৬. 'لَمْ يَفْعَلْ' কোন বাহাস?</strong><br> ক. مাজি মারুফ খ. মুজারে মারুফ গ. নফি জাহিদ ব-লাম ঘ. ফেলে আমর</p>
+                <p><strong>৭. 'لَا تَفْعَلْ' কোন বাহাস?</strong><br> ক. ফেলে আমর মারুফ খ. ফেলে নাহি মারুফ গ. মাজি মাজহুল ঘ. মুজারে মাজহুল</p>
+                <p><strong>৮. 'اِفْعَلْ' কোন বাহাস?</strong><br> ক. ফেলে আমর মারুফ খ. ফেলে আমর মাজহুল গ. ফেলে নাহি মারুফ ঘ. মাজি মারুফ</p>
+                <p><strong>৯. 'لِيُفْعَلْ' কোন বাহাস?</strong><br> ক. আমর মারুফ খ. আমর মাজহুল গ. নাহি মারুফ ঘ. নাহি মাজহুল</p>
+                <p><strong>১০. 'لَا تُفْعَلْ' কোন বাহাস?</strong><br> ক. নাহি মারুফ খ. নাহি মাজহুল গ. আমর মারুফ ঘ. আমর মাজহুল</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>১১. 'لَيَنْصُرَنَّ' কোন নুন তাকিদ?</strong><br> ক. নুন তাকিদ ছাকীলা খ. নুন তাকিদ খফীফা গ. নুন এ'রাবী ঘ. কোনটিই নয়</p>
+                <p><strong>১২. 'اِفْعَلَنْ' কোন নুন তাকিদ?</strong><br> ক. ছাকীলা খ. খফীফা গ. এ'রাবী ঘ. কোনটিই নয়</p>
+                <p><strong>১৩. 'لَا تَفْعَلَنَّ' এর বাহাস কী?</strong><br> ক. আমর খ. নাহি (ছাকীলা) গ. মাজি ঘ. মুজারে</p>
+                <p><strong>১৪. ছাকীলা নুন এর চিহ্ন কী?</strong><br> ক. নুন এ'রাবী খ. নুন সাাকিন গ. নুন তাশদীদযুক্ত ঘ. নুন যেরযুক্ত</p>
+                <p><strong>১৫. তাকিদ এর অর্থ কী?</strong><br> ক. নিষেধ খ. আদেশ গ. নিশ্চয়তা ঘ. অতীত</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>১৬. 'نَاصِرٌ' এর ওজন কোনটি?</strong><br> ক. مَفْعُولٌ খ. فَاعِلٌ গ. مَفْعَلٌ ঘ. أَفْعَلُ</p>
+                <p><strong>১৭. 'مَنْصُورٌ' কোন ইসম?</strong><br> ক. ইসমে ফায়েল খ. ইসমে মাফউল গ. ইসমে যরফ ঘ. ইসমে আলা</p>
+                <p><strong>১৮. 'مَكْتَبٌ' কোন ইসম?</strong><br> ক. ইসমে যরফ খ. ইসমে আলা গ. ইসমে ফায়েল ঘ. ইসমে মাফউল</p>
+                <p><strong>১৯. 'مِفْتَاحٌ' কোন ইসম?</strong><br> ক. ইসমে আলা খ. ইসমে তাফজীল গ. ইসমে ফায়েল ঘ. যমীর</p>
+                <p><strong>২০. 'أَكْبَرُ' কোন ইসম?</strong><br> ক. ইসমে তাফজীল খ. ইসমে মাফউল গ. ইসমে যরফ ঘ. ইসমে আলা</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>২১. 'مِفْعَالٌ' ওজনটি কিসের?</strong><br> ক. ইসমে আলা খ. ইসমে ফায়েল গ. ইসমে মাজি ঘ. যমীর</p>
+                <p><strong>২২. 'هُنَّ' কোন সীগাহ?</strong><br> ক. جمع مذكر غائب খ. جمع مؤنث غائب গ. جمع مؤنث حاضر ঘ. واحد مؤنث غائب</p>
+                <p><strong>২৩. 'أَنْتُمْ' কোন সীগাহ?</strong><br> ক. جمع مذكر حاضر খ. جمع مذكر غائب গ. جمع مؤنث حاضر ঘ. تثنية مذكر حاضر</p>
+                <p><strong>২৪. ইসমে মুশতাক কয় প্রকার?</strong><br> ক. ৫ খ. ৬ গ. ৭ ঘ. ৮</p>
+                <p><strong>২৫. 'جَمِيلٌ' কোন ইসম?</strong><br> ক. সিফাতে মুশাব্বাহ খ. ইসমে ফায়েল গ. ইসমে আলা ঘ. ইসমে মাফউল</p>
+            </div>
+        </div>
+    </div>
+    <div class="bahas-title" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff;">
+        <i class="fas fa-brain"></i> গ্র্যান্ড মেধা যাচাই: ২য় অংশ (প্রশ্ন ২৬ - ৫০)
+    </div>
+
+    <div class="info-card" style="border-left-color: #d97706;">
+        <div id="mcq-container">
+            <div style="margin-bottom: 20px;">
+                <p><strong>২৬. 'فَعَلَا' কোন সীগাহ?</strong><br> ক. تثنية مذكر غائب খ. جمع مذكر غائب গ. واحد مذكر غائب ঘ. تثنية مؤنث غائب</p>
+                <p><strong>২৭. 'تَضْرِبُ' কোন সীগাহ?</strong><br> ক. واحد مذكر غائب খ. واحد مذكر حاضر গ. واحد مؤنث غائب ঘ. تثنية مذكر حاضر</p>
+                <p><strong>২৮. 'لَا تَضْرِبْنَ' কোন বাহাস?</strong><br> ক. নাহি মারুফ খ. নাহি মাজহুল গ. আমর মারুফ ঘ. আমর মাজহুল</p>
+                <p><strong>২৯. 'مُكْرِمٌ' কোন ইসম?</strong><br> ক. ইসমে ফায়েল খ. ইসমে মাফউল গ. ইসমে যরফ ঘ. ইসমে আলা</p>
+                <p><strong>৩০. 'عَطْشَانُ' কোন প্রকারের বিশেষ্য?</strong><br> ক. সিফাতে মুশাব্বাহ খ. ইসমে মুবালাগা গ. ইসমে আলা ঘ. ইসমে তাফজীল</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>৩১. 'نَحْنُ' অর্থ কী?</strong><br> ক. আমি খ. আমরা গ. তুমি ঘ. তোমরা</p>
+                <p><strong>৩২. 'هُمَا' কোন সীগাহ?</strong><br> ক. تثنية مذكر غائب খ. جمع مذكر غائب গ. تثنية مؤنث حاضر ঘ. واحد مذكر غائب</p>
+                <p><strong>৩৩. 'غَفَّارٌ' কোন বাহাস?</strong><br> ক. ইসমে মুবালাগা খ. সিফাতে মুশাব্বাহ গ. ইসমে আলা ঘ. ইসমে ফায়েল</p>
+                <p><strong>৩৪. 'لَا تُفْعَلْ' কোন সীগাহ?</strong><br> ক. واحد مذكر غائب খ. واحد مذكر حاضر গ. واحد متكلم ঘ. جمع متكلم</p>
+                <p><strong>৩৫. 'مُكْرَمٌ' কোন ইসম?</strong><br> ক. ইসমে মাফউল খ. ইসমে ফায়েল গ. ইসমে যরফ ঘ. ইসমে আলা</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>৩৬. 'مِفْعَلَةٌ' ওজনটি কিসের?</strong><br> ক. ইসমে আলা খ. ইসমে ফায়েল গ. ইসমে মাফউল ঘ. ইসমে যরফ</p>
+                <p><strong>৩৭. 'كُبْرَى' কোন সীগাহর জন্য ব্যবহৃত হয়?</strong><br> ক. واحد مؤنث খ. واحد مذكر গ. جمع مذكر ঘ. جمع مؤنث</p>
+                <p><strong>৩৮. 'أَنْتُنَّ' কোন সীগাহ?</strong><br> ক. جمع مؤنث حاضر খ. جمع مؤنث غائب গ. جمع مذكر حاضر ঘ. جمع مذكر غائب</p>
+                <p><strong>৩৯. 'مَفَاعِلُ' কোন সীগাহর ওজন?</strong><br> ক. جمع (اسم الظرف) খ. واحد (اسم الآلة) গ. تثنية (اسم الفاعل) ঘ. কোনটিই নয়</p>
+                <p><strong>৪০. 'شُجَاعٌ' কোন ইসম?</strong><br> ক. সিফাতে মুশাব্বাহ খ. ইসমে তাফজীল গ. ইসমে আলা ঘ. ইসমে যরফ</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>৪১. 'تَفْعَلْنَ' কোন বাহাস?</strong><br> ক. মুজারে মারুফ খ. মাজি মারুফ গ. আমর মারুফ ঘ. নাহি মারুফ</p>
+                <p><strong>৪২. 'لَا أَفْعَلَنْ' কোন বাহাস?</strong><br> ক. নুন তাকিদ খফীফা খ. নুন তাকিদ ছাকীলা গ. সাধারণ নাহি ঘ. মাজি</p>
+                <p><strong>৪৩. 'أَنْتَ' কোন প্রকারের সর্বনাম?</strong><br> ক. যমীর মুনফাসিল খ. ফেল গ. ইসমে জামেদ ঘ. ইসমে মুশতাক</p>
+                <p><strong>৪৪. 'مِكْنَسَةٌ' অর্থ কী?</strong><br> ক. টেবিল খ. ঝাড়ু গ. চাবি ঘ. ছুরি</p>
+                <p><strong>৪৫. 'اِفْعَلُنَّ' কোন সীগাহ?</strong><br> ক. جمع مذكر حاضر খ. جمع مذكر غائب গ. واحد مذكر حاضر ঘ. تثنية মذكر حاضر</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p><strong>৪৬. মাসদার কী?</strong><br> ক. ক্রিয়ামূল খ. ক্রিয়া গ. বিশেষ্য ঘ. সর্বনাম</p>
+                <p><strong>৪৭. ইসমে জামেদ কোনটি?</strong><br> ক. رَجُلٌ খ. نَصْرٌ গ. نَاصِرٌ ঘ. مَنْصُورٌ</p>
+                <p><strong>৪৮. 'أَكْبَرَانِ' সীগাহটি কী?</strong><br> ক. تثنية مذكر খ. تثنية مؤنث গ. جمع مذكر ঘ. جمع مؤنث</p>
+                <p><strong>৪৯. মিজানের মোট কয়টি সীগাহ ব্যবহৃত হয়?</strong><br> ক. ১০ খ. ১২ গ. ১৪ ঘ. ১৬</p>
+                <p><strong>৫০. 'لَا نُفْعَلَنْ' কোন বাহাস?</strong><br> ক. নাহি মাজহুল খ. নাহি মারুফ গ. আমর মাজহুল ঘ. আমর মারুফ</p>
+            </div>
+        </div>
+    </div>
+
+    <!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>দিন ১৬ - সম্পূর্ণ মিজান রিভিশন ও মেধা যাচাই</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #1e3a8a; --secondary: #db2777; }
+        body { font-family: 'Hind Siliguri', sans-serif; background: #f8fafc; padding: 20px; }
+        .quiz-container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .option-group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 15px 0; }
+        .option-btn { border: 2px solid #e2e8f0; padding: 15px; border-radius: 8px; cursor: pointer; text-align: center; }
+        .selected { background: #3b82f6; color: white; border-color: #2563eb; }
+        .correct { background: #10b981 !important; color: white; border-color: #059669; }
+        .wrong { background: #ef4444 !important; color: white; border-color: #dc2626; }
+        #certificate { display: none; text-align: center; padding: 50px; border: 15px double gold; background: #fff8e1; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { background: var(--primary); color: white; padding: 15px 30px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+<div class="quiz-container">
+    <div id="entrance">
+        <h2><i class="fas fa-graduation-cap"></i> মিজান মেধা যাচাই পরীক্ষা</h2>
+        <input type="text" id="name" placeholder="তোমার নাম">
+        <input type="text" id="roll" placeholder="রোল নম্বর">
+        <input type="text" id="uni" placeholder="বিশ্ববিদ্যালয়ের নাম">
+        <button onclick="startQuiz()">পরীক্ষা শুরু করুন (সময় ৬০ মিনিট)</button>
+    </div>
+
+    <div id="quiz-ui" style="display:none;">
+        <div style="text-align: right; color: red; font-weight: bold;"><i class="fas fa-clock"></i> <span id="timer">60:00</span></div>
+        <div id="q-area"></div>
+        <button id="nextBtn" onclick="nextQ()">পরের প্রশ্ন</button>
+        <button id="submitBtn" style="display:none;" onclick="finishQuiz()">সাবমিট করুন</button>
+    </div>
+
+    
+
+    <div id="result-ui" style="display:none;">
+        <div id="certificate">
+            <h1 style="color: gold;">গোল্ডেন সার্টিফিকেট</h1>
+            <h2 id="certName"></h2>
+            <p>৫০টি প্রশ্নের পরীক্ষায় সফলভাবে উত্তীর্ণ হয়েছেন।</p>
+        </div>
+        <div id="review-area"></div>
+        <button onclick="window.print()">সার্টিফিকেট ডাউনলোড (প্রিন্ট)</button>
+    </div>
+</div>
+
+
+
+
+    <div class="golden-box">
+        <h2><i class="fas fa-trophy"></i> আলহামদুলিল্লাহ! কোর্স সম্পন্ন! 🏆</h2>
+        <p>তুমি আজ মিজানের ১৬টি ক্লাসের সফর সফলভাবে শেষ করেছ। ইসম ও ফেলের প্রতিটি গঠন প্রণালী এখন তোমার নখদর্পণে। এই ভিত্তি তোমাকে কুরআন ও হাদিস বোঝার পথে অনেক দূর এগিয়ে রাখবে। তোমার এই অর্জনের জন্য তুমি সত্যিই প্রশংসার দাবিদার। সামনের দিনগুলোতে এই জ্ঞানকে কাজে লাগিয়ে নিজের আরবি ভাষাজ্ঞানকে আরও সমৃদ্ধ করো!</p>
+    </div>
+
+    <div class="copyright">
+        © এটি Handwriting Therapy এর নিজস্ব সম্পদ।
+    </div>
+
+
+</div> <script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+<script>
+    const questions = [
+        {q: "فَعَلَ এর সীগাহ কোনটি?", a: ["واحد مذكر حاضر", "واحد مذكر غائب", "جمع مذكر غائب", "واحد مؤنث غائب"], c: 1},
+        {q: "يَنْصُرُونَ কোন সীগাহ?", a: ["واحد مذكر غائب", "جمع مذكر غائب", "واحد مذكر حاضر", "جمع مذكر حاضر"], c: 1},
+        {q: "ضَرَبْتُ কোন সীগাহ?", a: ["واحد متكلم", "جمع متكلم", "واحد مؤنث غائب", "واحد مذكر حاضر"], c: 0},
+        {q: "يَفْعَلْنَ কোন সীগাহ?", a: ["جمع مذكر غائب", "جمع مؤنث غائب", "جمع مؤنث حاضر", "تثنية مذكر غائب"], c: 1},
+        {q: "تَنْصُرِينَ কোন সীগাহ?", a: ["واحد مؤنث غائب", "واحد مؤنث حاضر", "تثنية مؤنث حاضر", "جمع مؤنث غائب"], c: 1},
+        {q: "لَمْ يَفْعَلْ কোন বাহাস?", a: ["مাজি মারুফ", "মুজারে মারুফ", "নফি জাহিদ ব-লাম", "ফেলে আমর"], c: 2},
+        {q: "لَا تَفْعَلْ কোন বাহাস?", a: ["ফেলে আমর মারুফ", "ফেলে নাহি মারুফ", "মাজি মাজহুল", "মুজারে মাজহুল"], c: 1},
+        {q: "اِفْعَلْ কোন বাহাস?", a: ["ফেলে আমর মারুফ", "ফেলে আমর মাজহুল", "ফেলে নাহি মারুফ", "মাজি মারুফ"], c: 0},
+        {q: "لِيُفْعَلْ কোন বাহাস?", a: ["আমর মারুফ", "আমর মাজহুল", "নাহি মারুফ", "নাহি মাজহুল"], c: 1},
+        {q: "لَا تُفْعَلْ কোন বাহাস?", a: ["নাহি মারুফ", "নাহি মাজহুল", "আমর মারুফ", "আমর মাজহুল"], c: 1},
+        {q: "لَيَنْصُرَنَّ কোন নুন তাকিদ?", a: ["ছাকীলা", "খফীফা", "এ'রাবী", "কোনটিই নয়"], c: 0},
+        {q: "اِفْعَلَنْ কোন নুন তাকিদ?", a: ["ছাকীলা", "খফীফা", "এ'রাবী", "কোনটিই নয়"], c: 1},
+        {q: "لَا تَفْعَلَنَّ এর বাহাস কী?", a: ["আমর", "নাহি (ছাকীলা)", "মাজি", "মুজারে"], c: 1},
+        {q: "ছাকীলা নুন এর চিহ্ন কী?", a: ["নুন এ'রাবী", "নুন সাাকিন", "নুন তাশদীদযুক্ত", "নুন যেরযুক্ত"], c: 2},
+        {q: "তাকিদ এর অর্থ কী?", a: ["নিষেধ", "আদেশ", "নিশ্চয়তা", "অতীত"], c: 2},
+        {q: "نَاصِرٌ এর ওজন কোনটি?", a: ["مَفْعُولٌ", "فَاعِلٌ", "مَفْعَلٌ", "أَفْعَلُ"], c: 1},
+        {q: "مَنْصُورٌ কোন ইসম?", a: ["ইসমে ফায়েল", "ইসমে মাফউল", "ইসমে যরফ", "ইসমে আলা"], c: 1},
+        {q: "مَسْجِدٌ কোন ইসম?", a: ["ইসমে যরফ", "ইসমে আলা", "ইসমে ফায়েল", "ইসমে মাফউল"], c: 0},
+        {q: "مِفْتَاحٌ কোন ইসম?", a: ["ইসমে আলা", "ইসমে তাফজীল", "ইসমে ফায়েল", "যমীর"], c: 0},
+        {q: "أَكْبَرُ কোন ইসম?", a: ["ইসমে তাফজীল", "ইসমে মাফউল", "ইসমে যরফ", "ইসমে আলা"], c: 0},
+        {q: "مِفْعَالٌ ওজনটি কিসের?", a: ["ইসমে আলা", "ইসমে ফায়েল", "ইসমে মাজি", "যমীর"], c: 0},
+        {q: "هُنَّ কোন সীগাহ?", a: ["جمع مذكر غائب", "جمع مؤنث غائب", "جمع مؤنث حاضر", "واحد مؤنث غائب"], c: 1},
+        {q: "أَنْتُمْ কোন সীগাহ?", a: ["جمع مذكر حاضر", "جمع مذكر غائب", "جمع مؤنث حاضر", "تثنية مذكر حاضر"], c: 0},
+        {q: "ইসমে মুশতাক কয় প্রকার?", a: ["৫", "৬", "৭", "৮"], c: 2},
+        {q: "جَمِيلٌ কোন ইসম?", a: ["সিফাতে মুশাব্বাহ", "ইসমে ফায়েল", "ইসমে আলা", "ইসমে মাফউল"], c: 0},
+        {q: "فَعَلَا কোন সীগাহ?", a: ["تثنية مذكر غائب", "جمع মذكر غائب", "واحد مذكر غائب", "তثنية مؤنث غائب"], c: 0},
+        {q: "تَضْرِبُ কোন সীগাহ?", a: ["واحد مذكر غائب", "واحد مذكر حاضر", "واحد مؤنث غائب", "تثنية مذكر حاضر"], c: 1},
+        {q: "لَا تَضْرِبْنَ কোন বাহাস?", a: ["নাহি মারুফ", "নাহি মাজহুল", "আমর মারুফ", "আমর মাজহুল"], c: 1},
+        {q: "مُكْرِمٌ কোন ইসম?", a: ["ইসমে ফায়েল", "ইসমে মাফউল", "ইসমে যরফ", "ইসমে আলা"], c: 0},
+        {q: "عَطْشَانُ কোন বিশেষ্য?", a: ["সিফাতে মুশাব্বাহ", "ইসমে মুবালাগা", "ইসমে আলা", "ইসমে তাফজীল"], c: 0},
+        {q: "نَحْنُ অর্থ কী?", a: ["আমি", "আমরা", "তুমি", "তোমরা"], c: 1},
+        {q: "هُمَا কোন সীগাহ?", a: ["تثنية مذكر غائب", "جمع মذكر غائب", "তثنية مؤনث حاضر", "واحد مذكر غائب"], c: 0},
+        {q: "غَفَّارٌ কোন বাহাস?", a: ["ইসমে মুবালাগা", "সিফাতে মুশাব্বাহ", "ইসমে আলা", "ইসমে ফায়েল"], c: 0},
+        {q: "لَا تُفْعَلْ কোন সীগাহ?", a: ["واحد مذكر غائب", "واحد مذكر حاضر", "واحد متكلم", "جمع متكلم"], c: 1},
+        {q: "مُكْرَمٌ কোন ইসম?", a: ["ইসমে মাফউল", "ইসমে ফায়েল", "ইসমে যরফ", "ইসমে আলা"], c: 0},
+        {q: "مِفْعَلَةٌ ওজনটি কিসের?", a: ["ইসমে আলা", "ইসমে ফায়েল", "ইসমে মাফউল", "ইসমে যরফ"], c: 0},
+        {q: "كُبْرَى ব্যবহৃত হয়?", a: ["واحد مؤنث", "واحد مذكر", "جمع مذكر", "جمع مؤনث"], c: 0},
+        {q: "أَنْتُنَّ কোন সীগাহ?", a: ["جمع مؤনث حاضر", "جمع مؤনث غائب", "جمع مذكر حاضر", "جمع مذكر غائب"], c: 0},
+        {q: "مَفَاعِلُ ওজনটি কীসের?", a: ["جمع (اسم الظرف)", "واحد (اسم الآلة)", "তثنية (اسم الفاعل)", "কোনটিই নয়"], c: 0},
+        {q: "شُجَاعٌ কোন ইসম?", a: ["সিফাতে মুশাব্বাহ", "ইসমে তাফজীল", "ইসমে আলা", "ইসমে যরফ"], c: 0},
+        {q: "تَفْعَلْنَ কোন বাহাস?", a: ["মুজারে মারুফ", "মাজি মারুফ", "আমর মারুফ", "নাহি মারুফ"], c: 0},
+        {q: "لَا أَفْعَلَنْ কোন বাহাস?", a: ["নুন তাকিদ খফীফা", "নুন তাকিদ ছাকীলা", "সাধারণ নাহি", "মাজি"], c: 1},
+        {q: "أَنْتَ কোন সর্বনাম?", a: ["যমীর মুনফাসিল", "ফেল", "ইসমে জামেদ", "ইসমে মুশতাক"], c: 0},
+        {q: "مِكْنَسَةٌ অর্থ কী?", a: ["টেবিল", "ঝাড়ু", "চাবি", "ছুরি"], c: 1},
+        {q: "اِفْعَلُنَّ কোন সীগাহ?", a: ["جمع مذكر حاضر", "جمع مذكر غائب", "واحد মذكر حاضر", "তثنية মذكر حاضر"], c: 0},
+        {q: "মাসদার কী?", a: ["ক্রিয়ামূল", "ক্রিয়া", "বিশেষ্য", "সর্বনাম"], c: 0},
+        {q: "ইসমে জামেদ কোনটি?", a: ["رَجُلٌ", "نَصْرٌ", "نَاصِرٌ", "مَنْصُورٌ"], c: 0},
+        {q: "أَكْبَرَانِ সীগাহটি কী?", a: ["তثنية مذكر", "তثنية مؤনث", "جمع مذكر", "جمع مؤনث"], c: 0},
+        {q: "মিজানের সীগাহ কয়টি?", a: ["১০", "১২", "১৪", "১৬"], c: 2},
+        {q: "لَا نُفْعَلَنْ কোন বাহাস?", a: ["নাহি মাজহুল", "নাহি মারুফ", "আমর মাজহুল", "আমর মারুফ"], c: 0}
+    ];
+
+    let currentQ = 0, score = 0, timer = 3600;
+    function startQuiz() {
+        if(!document.getElementById('name').value) return alert('নাম লিখুন!');
+        document.getElementById('entrance').style.display = 'none';
+        document.getElementById('quiz-ui').style.display = 'block';
+        setInterval(() => {
+            let m = Math.floor(timer/60); let s = timer%60;
+            document.getElementById('timer').innerText = m + ":" + (s<10?'0':'')+s;
+            if(timer-- <= 0) finishQuiz();
+        }, 1000);
+        showQ();
+    }
+    // এই অংশটি ফাইল থেকে খুঁজে বের করে মুছে ফেলুন এবং এটি বসান
+function showQ() {
+    let q = questions[currentQ];
+    let html = `<div class="question-card">
+                  <h4>প্রশ্ন ${currentQ + 1}: ${q.q}</h4>
+                  <div class="option-group">`;
+    q.a.forEach((opt, i) => {
+        html += `<div class="option-btn" onclick="selectOpt(this, ${i})">${opt}</div>`;
+    });
+    
+    // বাটনগুলো এখানে সুন্দরভাবে সাজানো হলো
+    html += `</div>
+             <div class="action-btns" style="display: flex; gap: 15px; margin-top: 25px; border-top: 1px solid #eee; padding-top: 20px;">
+                <button class="next-btn" onclick="nextQ()" style="background: #10b981; color: white; padding: 12px 25px; border: none; border-radius: 6px; cursor: pointer; flex: 1;">উত্তর জমা দিন</button>
+                <button class="skip-btn" onclick="skipQ()" style="background: #64748b; color: white; padding: 12px 25px; border: none; border-radius: 6px; cursor: pointer; flex: 1;">স্কিপ করুন</button>
+             </div>
+             </div>`;
+             
+    document.getElementById('q-area').innerHTML = html;
+}
+    let userAns = [];
+    function selectOpt(el, i) {
+        document.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        el.classList.add('selected');
+        userAns[currentQ] = i;
+        document.getElementById('submitBtn').style.display = (currentQ === questions.length - 1) ? 'block' : 'none';
+    }
+    // এটি নতুন করে যোগ করুন
+function skipQ() {
+    currentQ++;
+    if(currentQ < questions.length) {
+        showQ();
+    } else {
+        finishQuiz();
+    }
+}
+
+// এটি আগেরটির জায়গায় বসান
+function nextQ() {
+    if(userAns[currentQ] === undefined) return alert('দয়া করে একটি উত্তর সিলেক্ট করুন অথবা স্কিপ বাটনে ক্লিক করুন!');
+    
+    // উত্তর সঠিক কিনা যাচাই করে স্কোর আপডেট করা
+    if(userAns[currentQ] === questions[currentQ].c) {
+        score++;
+    }
+    
+    currentQ++;
+    if(currentQ < questions.length) {
+        showQ();
+    } else {
+        finishQuiz();
+    }
+}
+    function finishQuiz() {
+        document.getElementById('quiz-ui').style.display = 'none';
+        document.getElementById('result-ui').style.display = 'block';
+        document.getElementById('certName').innerText = document.getElementById('name').value;
+        let rev = `<h3>ফলাফল রিভিউ:</h3>`;
+        questions.forEach((q, i) => {
+            let status = (userAns[i] === q.c) ? 'correct' : 'wrong';
+            rev += `<p>${i+1}. ${q.q} - <b>${q.a[userAns[i]] || 'উত্তর দেননি'}</b></p>`;
+        });
+        document.getElementById('review-area').innerHTML = rev;
+    }
+    
+</script>
+
+</body>
+</html>
+

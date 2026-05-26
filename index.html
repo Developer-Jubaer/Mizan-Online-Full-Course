@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মীযান মাস্টার রোডম্যাপ - মেইন ড্যাশবোর্ড</title>
+    
+    <!-- Google Fonts: Hind Siliguri -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #10b981;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --hover-color: #eff6ff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .class-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            text-decoration: none;
+            color: var(--text-main);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid var(--secondary);
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .class-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            background-color: var(--hover-color);
+            border-top-color: var(--accent);
+        }
+
+        .day-badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .class-card:hover .day-badge {
+            background: var(--accent);
+        }
+
+        .class-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .class-desc {
+            font-size: 1rem;
+            color: #64748b;
+        }
+
+        .holiday-card {
+            border-top-color: #fbbf24;
+        }
+        
+        .holiday-card .day-badge {
+            background: #fbbf24;
+            color: #000;
+        }
+
+        .holiday-card:hover .day-badge {
+            background: #f59e0b;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>মীযান মাস্টার রোডম্যাপ</h1>
+        <p>আরবি বিভাগ, রাজশাহী বিশ্ববিদ্যালয় - ১৫ দিনের গ্রুপ স্টাডি প্ল্যান</p>
+    </header>
+
+    <div class="grid-container">
+        <!-- দিন ১ -->
+        <a href="day1.html" class="class-card">
+            <span class="day-badge">দিন ১</span>
+            <div class="class-title">ফেলে মাজি মুতলাক</div>
+            <div class="class-desc">মাজি মুতলাকের সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান (অর্থ ও অডিও সহ)।</div>
+        </a>
+
+        <!-- দিন ২ -->
+        <a href="day2.html" class="class-card">
+            <span class="day-badge">দিন ২</span>
+            <div class="class-title">ফেলে মাজি কারীব</div>
+            <div class="class-desc">মাজি কারীবের সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৩ -->
+        <a href="day3.html" class="class-card">
+            <span class="day-badge">দিন ৩</span>
+            <div class="class-title">ফেলে মাজি বায়ীদ</div>
+            <div class="class-desc">মাজি বায়ীদের সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৪ -->
+        <a href="day4.html" class="class-card">
+            <span class="day-badge">দিন ৪</span>
+            <div class="class-title">ফেলে মাজি ইস্তিমরারী</div>
+            <div class="class-desc">মাজি ইস্তিমরারীর সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৫ -->
+        <a href="day5.html" class="class-card">
+            <span class="day-badge">দিন ৫</span>
+            <div class="class-title">ফেলে মাজি ইহতিমালী</div>
+            <div class="class-desc">মাজি ইহতিমালীর সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৬ -->
+        <a href="day6.html" class="class-card">
+            <span class="day-badge">দিন ৬</span>
+            <div class="class-title">ফেলে মাজি তামান্নায়ী</div>
+            <div class="class-desc">মাজি তামান্নায়ীর সংজ্ঞা, গঠনের নিয়ম এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৭ (ছুটি) -->
+        <a href="day7.html" class="class-card holiday-card">
+            <span class="day-badge">দিন ৭</span>
+            <div class="class-title">ঈদের ছুটি ও রিভিশন</div>
+            <div class="class-desc">এদিন নতুন পড়া নেই। মস্তিষ্ককে বিশ্রাম দিন এবং শুধু রিভিশন করুন।</div>
+        </a>
+
+        <!-- দিন ৮ -->
+        <a href="day8.html" class="class-card">
+            <span class="day-badge">দিন ৮</span>
+            <div class="class-title">ফেলে মুজারে</div>
+            <div class="class-desc">বর্তমান ও ভবিষ্যৎ কালের গঠন এবং ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ৯ -->
+        <a href="day9.html" class="class-card">
+            <span class="day-badge">দিন ৯</span>
+            <div class="class-title">নফী তাকিদ ব-লান</div>
+            <div class="class-desc">'লান' যুক্ত মুজারের নিয়ম ও ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ১০ -->
+        <a href="day10.html" class="class-card">
+            <span class="day-badge">দিন ১০</span>
+            <div class="class-title">জাহিদ ব-লাম</div>
+            <div class="class-desc">'লাম' যুক্ত করে অতীত কালের নেতিবাচক অর্থ গঠন ও ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ১১ -->
+        <a href="day11.html" class="class-card">
+            <span class="day-badge">দিন ১১</span>
+            <div class="class-title">নুন তাকিদ ছাকীলা ও খফীফা</div>
+            <div class="class-desc">দৃঢ়তা জ্ঞাপক নুন যুক্ত করার নিয়ম ও গর্দান।</div>
+        </a>
+
+        <!-- দিন ১২ -->
+        <a href="day12.html" class="class-card">
+            <span class="day-badge">দিন ১২</span>
+            <div class="class-title">ফেলে আমর</div>
+            <div class="class-desc">আদেশবাচক ক্রিয়ার গঠন ও ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ১৩ -->
+        <a href="day13.html" class="class-card">
+            <span class="day-badge">দিন ১৩</span>
+            <div class="class-title">ফেলে নাহি</div>
+            <div class="class-desc">নিষেধবাচক ক্রিয়ার গঠন ও ৫৬টি গর্দান।</div>
+        </a>
+
+        <!-- দিন ১৪ -->
+        <a href="day14.html" class="class-card">
+            <span class="day-badge">দিন ১৪</span>
+            <div class="class-title">ইসমুল ফায়েল ও মাফউল</div>
+            <div class="class-desc">কর্তৃবাচক ও কর্মবাচক বিশেষ্যের গঠন ও গর্দান।</div>
+        </a>
+
+        <!-- দিন ১৫ -->
+        <a href="day15.html" class="class-card">
+            <span class="day-badge">দিন ১৫</span>
+            <div class="class-title">ইসমুল যরফ ও আলাহ + রিভিশন</div>
+            <div class="class-desc">স্থান, কাল ও যন্ত্রবাচক বিশেষ্য এবং পুরো কোর্সের গ্র্যান্ড রিভিশন।</div>
+        </a>
+
+        <a href="day16.html" class="class-card">
+    <span class="day-badge">দিন ১৬</span>
+    <div class="class-title">সম্পূর্ণ মিজান রিভিশন ও মেধা যাচাই</div>
+    <div class="class-desc">১৬টি ক্লাসের সারসংক্ষেপ ও ইন্টারঅ্যাক্টিভ পরীক্ষা।</div>
+</a>
+
+
+    </div>
+</div>
+
+</body>
+</html>
